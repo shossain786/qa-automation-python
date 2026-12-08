@@ -1,0 +1,14 @@
+[
+  {"case": "valid",
+   "user": {"name": "Sara", "email": "sara@example.com", "age": 30},
+   "error": null},
+  {"case": "no-name",
+   "user": {"name": "", "email": "sara@example.com", "age": 30},
+   "error": "name is required"},
+  {"case": "bad-email",
+   "user": {"name": "Sara", "email": "sara.example.com", "age": 30},
+   "error": "email is invalid"},
+  {"case": "too-young",
+   "user": {"name": "Tom", "email": "tom@example.com", "age": 16},
+   "error": "must be 18 or older"}
+]

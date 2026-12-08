@@ -1,0 +1,7 @@
+case,price,percent,expected
+ten-percent,100,10,90.0
+no-discount,100,0,100.0
+free,100,100,0.0
+quarter-off,59.99,25,44.99
+odd-price,19.99,15,16.99
+big-sale,80,50,40.0
