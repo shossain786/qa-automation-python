@@ -9,6 +9,7 @@ Every video has its own folder. Clone once, then `cd` into the week you're watch
 | 2 | pytest fixtures explained with real test examples | [`week02-fixtures`](week02-fixtures) |
 | 3 | Parametrize tests in pytest: stop copy-pasting test cases | [`week03-parametrize`](week03-parametrize) |
 | 4 | Reading CSV/JSON test data in Python for data-driven tests | [`week04-test-data`](week04-test-data) |
+| 5 | Selenium with Python: setup and first test | [`week05-selenium`](week05-selenium) |
 
 ## Setup (once)
 
@@ -27,4 +28,5 @@ cd week01-first-test
 pytest -v
 ```
 
-Every test passes on a clean clone.
+Every test passes on a clean clone. From Week 5 on you also need Google Chrome installed; Selenium downloads the matching driver by itself.
+Week 5 tests open real Chrome windows; add `--headless` to run them without a window.
